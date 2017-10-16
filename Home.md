@@ -10,4 +10,4 @@ Estos datos serán obtenidos de:
 
 - los resultados de la encuestas realizadas en el Tour ENEDI. 
 
-Este Wiki ofrece información que viene a complementar el [README.md](https://github.com/profesorfaco/enedi/blob/master/README.md) que pueden encontrar entre los archivos del repositorio.
+Este Wiki ofrece información que puede ayudarte a sortear lagunas respecto del desarrollo web: [HTML](https://github.com/profesorfaco/enedi/wiki/HTML), [CSS](https://github.com/profesorfaco/enedi/wiki/CSS), [JavaScript](https://github.com/profesorfaco/enedi/wiki/JavaScript)
