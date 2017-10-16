@@ -7,5 +7,4 @@ El código JavaScript se puede incluir o vincular al documento HTML entre etique
 Más información:
 
 - [Guía de JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide)
-- [Introducción a JavaScript](http://librosweb.es/libro/javascript/)
 - [JavaScript para Gatos](https://jsparagatos.com/)
