@@ -5,7 +5,7 @@ Así, por ejemplo, puedo indicar que el contenido `Hola mundo!` sea un elemento 
 ```
 <h1>Hola mundo!</h1>
 ```
-En este caso, utilizo una etiqueta de apertura `<h1>` y una etiqueta de cierre`</h1>`. Estas etiquetas que marcan el contenido para convertirlo en un elemento HTML, son parte de una serie limitada de [etiquetas utilizadas en este lenguaje](http://html5doctor.com/element-index/). 
+En este caso, utilizo una etiqueta de apertura `<h1>` y una etiqueta de cierre`</h1>`. Estas etiquetas, que marcan al contenido para convertirlo en un elemento HTML, son parte de una serie limitada de [etiquetas utilizadas en este lenguaje](http://html5doctor.com/element-index/). 
 
 En la etiqueta de apertura también puedo agregar uno o varios **atributos**, con un par **nombre** y **"valor"**. 
 
