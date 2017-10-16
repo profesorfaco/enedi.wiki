@@ -1,12 +1,13 @@
-**HTML (HyperText Markup Language en inglés)** es un lenguaje usado para indicar el significado semántico de los contenidos de una página web. Esta indicación se hace a través de elementos, que se estructuran entre una serie de etiquetas.
+**HTML (HyperText Markup Language en inglés)** es un lenguaje descriptivo, utilizado para indicar el significado semántico de los contenidos de una página web. Esta indicación se hace a través de elementos.
 
 Así, por ejemplo, puedo indicar que el contenido `Hola mundo!` sea un elemento de encabezado de primer nivel:
 
 ```
 <h1>Hola mundo!</h1>
 ```
+En este caso, utilizo una etiqueta de apertura `<h1>` y una etiqueta de cierre`</h1>`. Estas etiquetas que marcan el contenido para convertirlo en un elemento HTML, son parte de una serie limitada de [etiquetas utilizadas en este lenguaje](http://html5doctor.com/element-index/). 
 
-En la primera etiqueta también puedo agregar uno o varios **atributos**, con un par **nombre** y **"valor"**. 
+En la etiqueta de apertura también puedo agregar uno o varios **atributos**, con un par **nombre** y **"valor"**. 
 
 ```
 <h1 nombre="valor">Hola mundo!</h1>
