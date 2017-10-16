@@ -1,4 +1,4 @@
-**HTML (HyperText Markup Language en inglés)** es un lenguaje descriptivo, utilizado para indicar el significado semántico de los contenidos de una página web. Esta indicación se hace a través de elementos.
+**HTML (HyperText Markup Language en inglés)** es un lenguaje descriptivo, utilizado para marcar significados y jerarquías de los contenidos de una página web. Esta indicación se hace a través de elementos.
 
 Así, por ejemplo, puedo indicar que el contenido `Hola mundo!` sea un elemento de encabezado de primer nivel:
 
